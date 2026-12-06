@@ -37,8 +37,7 @@ export default function Home() {
           <span className="section-label">GROUP 7 · COMP229</span>
           <h1>Campus plans,<br />finally in one place.</h1>
           <p>
-            CampusSync helps students share workshops, club meetings, sports,
-            and academic events without complicated event-management tools.
+            CampusSync brings campus workshops, club meetings, sports, and academic events into one simple calendar.
           </p>
           <div className="hero-actions">
             <Link className="button" to={user ? "/events/new" : "/register"}>
