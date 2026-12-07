@@ -37,3 +37,5 @@ jobs:
 
       - name: Build the server
         run: npm run build:server
+      - name: Run Cypress end-to-end tests
+        run: npm run test:e2e
